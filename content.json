@@ -1,0 +1,1287 @@
+{
+  "projects": [
+    {
+      "_id": "ce32ab0b1b340b5771779b9b",
+      "slug": "scoutlead",
+      "name": "ScoutLead",
+      "specialization": "b8e242a60a745e6fa4dcaaae",
+      "description": "How can a freelancer go from finding a business to starting a useful conversation? My team built ScoutLead to explore that question during the Hack2skill session in Kochi.\nThe workflow starts with a business type and location. A freelancer can review a lead, inspect its website and prepare a message about a specific issue. The person doing the outreach decides what to send.\nThe demo uses sample businesses. When the audit lacks evidence, it shows N/A. Sending a draft requires approval.",
+      "skills": [
+        "4ed6dbc37a3ec9fcf202877c",
+        "8f1f0a16c42ab5c0463580dd"
+      ],
+      "links": [
+        {
+          "title": "Live",
+          "link": "https://scoutlead.ai.studio/"
+        }
+      ],
+      "summary": "A workspace for finding small businesses that could use a better website",
+      "stack": [
+        "Web development",
+        "Lead discovery",
+        "Team project"
+      ],
+      "showcase": {
+        "current": true,
+        "title": "Find a reason to reach out",
+        "body": "A local shop has a website, but can customers find what they need? My team built ScoutLead so freelancers can spot a specific issue and draft a useful first message",
+        "demo": "map"
+      }
+    },
+    {
+      "_id": "a7a997874595331dad474886",
+      "slug": "borewell-automation",
+      "name": "Borewell Automation",
+      "specialization": "d52dda93c532f7517660bae2",
+      "description": "A pump is easy to turn on. Knowing when it should switch off is the more interesting part.\nI worked on a borewell control project that monitors the water level and uses it to automate pump operation.\nWhat I enjoyed was connecting a physical reading to a clear decision that the controller could act on.",
+      "skills": [
+        "67a127731421c4128746ff8b",
+        "a6fe53e9e5fe81f3f83e7ad6"
+      ],
+      "summary": "Using water levels to guide a pump",
+      "stack": [
+        "Electronics",
+        "Sensing",
+        "Automation"
+      ],
+      "showcase": {
+        "title": "Let the water level run the pump",
+        "body": "A tank on the roof is easy to forget. A level sensor tells the pump when to refill it and when to stop, so nobody has to wait by the switch",
+        "demo": "water"
+      }
+    },
+    {
+      "_id": "6f4ee3cf803d54f30c349e12",
+      "slug": "advanced-home-automation",
+      "name": "IoT Based Home Automation",
+      "relation": "e4df3c12e05379b5883687c4",
+      "specialization": "c2f2b13bd51019f342d313c1",
+      "startAt": "2024-04",
+      "endAt": "2024-05",
+      "description": "Have you ever left home and wondered whether you switched off a light?\nI built a home automation system with Wi-Fi controllers so I could switch lights and appliances on or off remotely\nI focused on simple controls that could work with additional devices as the system grew",
+      "skills": [
+        "ceeffab6f768732fb4dc6c00",
+        "d4e628d17e38575bfc93b957",
+        "dc940ff21bbd6c7cefb067c1",
+        "0ed1791061efd0840715d1c2",
+        "edd65a53c84772e123d65a3c",
+        "74ce55e726b101dcf7f4ed93",
+        "d4106da950364d9b060d0fb8",
+        "9783c1326c86ab8c8ebcd4b3"
+      ],
+      "summary": "Remote control for lights and appliances",
+      "stack": [
+        "Wi-Fi",
+        "Microcontrollers",
+        "Embedded C",
+        "IoT"
+      ],
+      "showcase": {
+        "title": "Left a light on?",
+        "body": "Check the lights after you leave and switch them off from your phone. I connected household devices to Wi-Fi so they can be controlled from anywhere",
+        "demo": "lights"
+      }
+    },
+    {
+      "_id": "68753a0a5237bb354a1af14b",
+      "slug": "bike-rental-prediction",
+      "name": "Bike Rental Prediction",
+      "specialization": "43c3e060f3ee255cc861422e",
+      "description": "I used a bike rental dataset to explore what temperature, humidity and wind speed could tell me about rental demand.\nI started with linear regression, then compared polynomial features and regularization. I used a held-out test set to see how the models handled unseen observations.\nThe exercise helped me understand why adding complexity can improve the fit on training data while making predictions less reliable on new data.",
+      "skills": [
+        "3a8dade7357fb53834b09cd8",
+        "d4923ceb12902f05365346d5",
+        "1416eb3f0ab939b994378111"
+      ],
+      "summary": "Estimating the number of bikes people will rent",
+      "stack": [
+        "Python",
+        "Regression",
+        "Model evaluation"
+      ],
+      "showcase": {
+        "title": "How many bikes will riders need?",
+        "body": "A rental shop needs to plan before the first rider arrives. I tested how well temperature, humidity and wind speed could predict demand on days the model hadn’t seen",
+        "demo": "bike"
+      }
+    },
+    {
+      "_id": "4b13c10bd1f22b130d8f68d1",
+      "slug": "e-commerce-website",
+      "name": "E Commerce Website",
+      "relation": "995db2424e542b9e04dd4745",
+      "specialization": "b8e242a60a745e6fa4dcaaae",
+      "startAt": "2025-07",
+      "endAt": "2025-08",
+      "description": "I built a store with Node.js and MongoDB to learn how a storefront connects to a server and a database\nThe front end lets users choose their own store theme and change how products are laid out",
+      "skills": [
+        "838933ca5dca2c9d5474c6b4",
+        "8f1f0a16c42ab5c0463580dd",
+        "f441f183250416732519eeec",
+        "918260528f064c9b7ade2f95",
+        "74ccbf3bdf2e4b44452b59ae",
+        "e2a1112d6f6ac470997efa3a",
+        "4759ef963f99db2de767230c",
+        "d3f928ed3321ea4a496ca6ab",
+        "fdbe057dbbece172316c12fc",
+        "9783c1326c86ab8c8ebcd4b3"
+      ],
+      "links": [
+        {
+          "title": "GitHub",
+          "link": "https://github.com/ytshidan50/E-CommerceWebsite1"
+        }
+      ],
+      "summary": "A storefront you can restyle",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Express.js",
+        "MongoDB",
+        "Node.js",
+        "Handlebars.js"
+      ],
+      "showcase": {
+        "title": "Give your shop a new look",
+        "body": "Store owners can change the colours and rearrange products for a new collection while keeping the same catalogue. I built the shop with Node.js and MongoDB",
+        "demo": "store"
+      }
+    }
+  ],
+  "experience": [
+    {
+      "_id": "a748419609ab7ed6c1bd8032",
+      "slug": "brototype",
+      "company": "Brototype",
+      "specialization": "Machine Learning Engineer",
+      "field": "43c3e060f3ee255cc861422e",
+      "location": "Kochi, Kerala, India",
+      "type": "Full-time",
+      "mode": "On-site",
+      "startAt": "2025-12",
+      "endAt": "present",
+      "description": "- Prepare datasets in Python, clean the data and explore patterns\n- Build and evaluate regression and classification models",
+      "skills": [
+        "7bc94c5e3b8d81e1f2d6493c",
+        "3a8dade7357fb53834b09cd8",
+        "022a54efbc6b5ce6194dc99f",
+        "32c6b2d7bad25d0bc7979a6c",
+        "1f33749842a278f5e1033ca7"
+      ]
+    },
+    {
+      "_id": "91858e648fc5aefabb4ee74f",
+      "slug": "smart-enterprises",
+      "company": "WARRIOR POWER",
+      "specialization": "Quality Engineer",
+      "field": "23b7303b0b77484754b3aa7d",
+      "location": "Manjeri, Kerala, India",
+      "type": "Full-time",
+      "mode": "On-site",
+      "startAt": "2025-02",
+      "endAt": "2025-07",
+      "description": "I worked on inverter quality at Warrior Power India (Smart Enterprises Pvt Ltd), checking components and finished units against production standards\n- Tested components and assembled inverters for defects\n- Worked with the production team to correct assembly issues and prevent repeat failures\n- Documented inspection results and reported production inconsistencies",
+      "skills": [
+        "67880832cb779bb65123fa05",
+        "b04ce5a088bcc33f6d888eab",
+        "086def546ff2bbe550c25be7",
+        "82bb19e479816223a5a3649c",
+        "97a1ec3d0e08e8ffb8ef220e",
+        "b007fc9a2cb84f1aca2db8f1",
+        "fe50412dd5b8ac9b313583df",
+        "c107a578bcbc17d145325f26"
+      ]
+    },
+    {
+      "_id": "6313295d708193157fea0591",
+      "slug": "walkaroo",
+      "company": "Walkaroo International Private Limited",
+      "specialization": "Machine Operator",
+      "field": "23b7303b0b77484754b3aa7d",
+      "location": "Nellore, Andhra Pradesh, India",
+      "type": "Full-time",
+      "mode": "On-site",
+      "startAt": "2024-06",
+      "endAt": "2025-01",
+      "description": "I managed an assigned manufacturing line, coordinating operators and monitoring output throughout the shift\n- Kept machine operations on schedule and coordinated the team’s tasks\n- Inspected finished output and addressed issues affecting quality or production targets",
+      "skills": [
+        "67880832cb779bb65123fa05",
+        "0cbde2b0ae81135ad8a449f2",
+        "46074f2459061496094711db",
+        "6f0177fe1d4d7d29b0538d1e",
+        "b007fc9a2cb84f1aca2db8f1"
+      ]
+    },
+    {
+      "_id": "5c823fe585682065b5043550",
+      "slug": "embronics",
+      "company": "Embronics",
+      "specialization": "Supervisor",
+      "field": "d52dda93c532f7517660bae2",
+      "type": "Part-time",
+      "startAt": "2021-06",
+      "endAt": "2024-07",
+      "description": "- Supervised electronics manufacturing at Embronics under the Kerala Startup Mission’s Industry on Campus initiative\n- Coordinated work on the production floor",
+      "skills": [
+        "82bb19e479816223a5a3649c",
+        "87816252f8e6616dfa634d5b",
+        "0ed1791061efd0840715d1c2",
+        "81a2d4460569af82318ce4eb",
+        "d4106da950364d9b060d0fb8",
+        "fe50412dd5b8ac9b313583df"
+      ]
+    },
+    {
+      "_id": "995db2424e542b9e04dd4745",
+      "slug": "web-development",
+      "company": "Self-employed",
+      "specialization": "Web Development Self Learner",
+      "field": "b8e242a60a745e6fa4dcaaae",
+      "mode": "Remote",
+      "startAt": "2025-08",
+      "endAt": "2025-11",
+      "description": "- Built a customizable e-commerce storefront\n- Connected the front end to a Node.js server and MongoDB",
+      "skills": [
+        "838933ca5dca2c9d5474c6b4",
+        "8f1f0a16c42ab5c0463580dd",
+        "f441f183250416732519eeec",
+        "918260528f064c9b7ade2f95",
+        "74ccbf3bdf2e4b44452b59ae",
+        "e2a1112d6f6ac470997efa3a",
+        "4759ef963f99db2de767230c",
+        "d3f928ed3321ea4a496ca6ab",
+        "fdbe057dbbece172316c12fc",
+        "9783c1326c86ab8c8ebcd4b3"
+      ]
+    },
+    {
+      "_id": "042246f5b3ffdfd17aa89dbf",
+      "slug": "srishti-robotics",
+      "company": "Srishti Robotics Technologies Pvt Ltd",
+      "specialization": "Robotics and Internet of Things Intern",
+      "field": "c2f2b13bd51019f342d313c1",
+      "location": "Kochi, Ernakulam, Kerala, India",
+      "type": "Internship",
+      "mode": "On-site",
+      "startAt": "2023-05",
+      "endAt": "2023-06",
+      "description": "- Worked with embedded systems and MIT App Inventor\n- Practised troubleshooting connected devices",
+      "skills": [
+        "ceeffab6f768732fb4dc6c00",
+        "91d61104b6495a00ace3da1b",
+        "0793f784c076909609c23bff",
+        "26e101d53900e17033082b20",
+        "0ed1791061efd0840715d1c2"
+      ]
+    },
+    {
+      "_id": "a5839c84308c1464f7747883",
+      "slug": "edapt",
+      "company": "Edapt",
+      "specialization": "Artificial Intelligence and Robotics Intern",
+      "field": "434b27a43c27d8f9e04504d0",
+      "location": "Inkel City, Malappuram, Kerala, India",
+      "type": "Internship",
+      "mode": "On-site",
+      "startAt": "2022-05",
+      "endAt": "2022-06",
+      "description": "- Explored the foundations of artificial intelligence and robotics",
+      "skills": [
+        "c3c3c80ccd517f82e24ec299",
+        "91d61104b6495a00ace3da1b",
+        "0ed1791061efd0840715d1c2"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "_id": "d462ec332dc9dfa10fb6c266",
+      "slug": "ai-ml-engineering",
+      "institute": "Brototype",
+      "standard": "Professional Training",
+      "specialization": "AI/ML Engineering",
+      "field": "43c3e060f3ee255cc861422e",
+      "location": "Kochi, Kerala",
+      "startAt": "2025-12",
+      "endAt": "present",
+      "description": "I work with real datasets in Python, from cleaning the data to comparing regression and classification models. I’m especially interested in applying these techniques to readings from physical systems.",
+      "skills": [
+        "3a8dade7357fb53834b09cd8",
+        "94ea59be949043c9aec3f868",
+        "04398a97fb3d7b10f4fe9881",
+        "6927db628f76dada89ae83ab",
+        "1847d408bc564182f884f262",
+        "e748c3f27d4f4d5174b57b29",
+        "76394436ec1d621b7451586a",
+        "7f08a8bce74451e3d97f872f",
+        "d4923ceb12902f05365346d5",
+        "b44acd6e2ae634db1470443e",
+        "1416eb3f0ab939b994378111",
+        "f1442cc2ede60a70aa68f873",
+        "022a54efbc6b5ce6194dc99f",
+        "32c6b2d7bad25d0bc7979a6c",
+        "1f33749842a278f5e1033ca7",
+        "7bc94c5e3b8d81e1f2d6493c"
+      ]
+    },
+    {
+      "_id": "e4df3c12e05379b5883687c4",
+      "slug": "electronics-communication",
+      "institute": "AKNSM Government Polytechnic College, Thirurangadi",
+      "standard": "3-Year Professional Diploma",
+      "specialization": "Electronics & Communication Engineering",
+      "field": "d52dda93c532f7517660bae2",
+      "location": "Malappuram, Kerala",
+      "startAt": "2021-06",
+      "endAt": "2024-06",
+      "description": "I studied how circuits, sensors and communication systems work together. My projects included automating a borewell pump and connecting household devices for remote control.",
+      "skills": [
+        "3a8dade7357fb53834b09cd8",
+        "4901375131fe4ad90daa1032",
+        "3f3f3b1d981832ef80b59767",
+        "ceeffab6f768732fb4dc6c00",
+        "67a127731421c4128746ff8b",
+        "a6fe53e9e5fe81f3f83e7ad6",
+        "91d61104b6495a00ace3da1b",
+        "7bc94c5e3b8d81e1f2d6493c",
+        "0ed1791061efd0840715d1c2",
+        "81a2d4460569af82318ce4eb",
+        "8f3534f9616bd0765f334f6a",
+        "edd65a53c84772e123d65a3c",
+        "74ce55e726b101dcf7f4ed93",
+        "a6151af13859def8dd07238f",
+        "0793f784c076909609c23bff",
+        "4225e414872c24398f17bd5d",
+        "d9ee19e27b053c106a4e5d11",
+        "26e101d53900e17033082b20",
+        "5d95b2aef56c8b5602476027",
+        "8c2083323e126132243bf112",
+        "9783c1326c86ab8c8ebcd4b3",
+        "097b6b216b53c7876e135744",
+        "d4106da950364d9b060d0fb8",
+        "c107a578bcbc17d145325f26"
+      ],
+      "result": "7.23 CGPA"
+    },
+    {
+      "_id": "dea91ce4aa94e7a5254636a7",
+      "slug": "sslc",
+      "institute": "Government Boys Higher Secondary School",
+      "standard": "SSLC",
+      "specialization": "Secondary School",
+      "field": "7df0ed6ba03964f79364e8fe",
+      "location": "Manjeri, Kerala",
+      "startAt": "2020-07",
+      "endAt": "2021-06",
+      "result": "83%"
+    }
+  ],
+  "fields": [
+    {
+      "_id": "43c3e060f3ee255cc861422e",
+      "name": "AI/ML",
+      "logo": "network"
+    },
+    {
+      "_id": "d52dda93c532f7517660bae2",
+      "name": "Electronics",
+      "logo": "circuit"
+    },
+    {
+      "_id": "b8e242a60a745e6fa4dcaaae",
+      "name": "Web Development",
+      "logo": "skills"
+    },
+    {
+      "_id": "c2f2b13bd51019f342d313c1",
+      "name": "IoT",
+      "logo": "home"
+    },
+    {
+      "_id": "23b7303b0b77484754b3aa7d",
+      "name": "Manufacturing",
+      "logo": "tools"
+    },
+    {
+      "_id": "7df0ed6ba03964f79364e8fe",
+      "name": "General Education",
+      "logo": "school"
+    },
+    {
+      "_id": "434b27a43c27d8f9e04504d0",
+      "name": "Robotics",
+      "logo": "tools"
+    },
+    {
+      "_id": "e726389f37f6ad711ab1b25a",
+      "name": "Communication",
+      "logo": "contact"
+    },
+    {
+      "_id": "b55731f3f3b4f58c3bf8ce5a",
+      "name": "Programming",
+      "logo": "skills"
+    },
+    {
+      "_id": "87f23f3dd9a41a32e6837149",
+      "name": "Leadership & Management",
+      "logo": "lead"
+    }
+  ],
+  "skills": [
+    {
+      "_id": "3a8dade7357fb53834b09cd8",
+      "name": "Python",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266",
+        "68753a0a5237bb354a1af14b",
+        "e4df3c12e05379b5883687c4",
+        "a748419609ab7ed6c1bd8032"
+      ],
+      "fields": [
+        "43c3e060f3ee255cc861422e",
+        "b55731f3f3b4f58c3bf8ce5a"
+      ]
+    },
+    {
+      "_id": "94ea59be949043c9aec3f868",
+      "name": "Data cleaning",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266"
+      ],
+      "fields": [
+        "43c3e060f3ee255cc861422e"
+      ]
+    },
+    {
+      "_id": "04398a97fb3d7b10f4fe9881",
+      "name": "Exploratory data analysis",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266"
+      ],
+      "fields": [
+        "43c3e060f3ee255cc861422e"
+      ]
+    },
+    {
+      "_id": "6927db628f76dada89ae83ab",
+      "name": "NumPy",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266"
+      ],
+      "fields": [
+        "43c3e060f3ee255cc861422e"
+      ]
+    },
+    {
+      "_id": "1847d408bc564182f884f262",
+      "name": "pandas",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266"
+      ],
+      "fields": [
+        "43c3e060f3ee255cc861422e"
+      ]
+    },
+    {
+      "_id": "e748c3f27d4f4d5174b57b29",
+      "name": "Matplotlib",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266"
+      ],
+      "fields": [
+        "43c3e060f3ee255cc861422e"
+      ]
+    },
+    {
+      "_id": "76394436ec1d621b7451586a",
+      "name": "Seaborn",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266"
+      ],
+      "fields": [
+        "43c3e060f3ee255cc861422e"
+      ]
+    },
+    {
+      "_id": "7f08a8bce74451e3d97f872f",
+      "name": "scikit-learn",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266"
+      ],
+      "fields": [
+        "43c3e060f3ee255cc861422e"
+      ]
+    },
+    {
+      "_id": "d4923ceb12902f05365346d5",
+      "name": "Regression",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266",
+        "68753a0a5237bb354a1af14b"
+      ],
+      "fields": [
+        "43c3e060f3ee255cc861422e"
+      ]
+    },
+    {
+      "_id": "b44acd6e2ae634db1470443e",
+      "name": "Classification",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266"
+      ],
+      "fields": [
+        "43c3e060f3ee255cc861422e"
+      ]
+    },
+    {
+      "_id": "1416eb3f0ab939b994378111",
+      "name": "Model evaluation",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266",
+        "68753a0a5237bb354a1af14b"
+      ],
+      "fields": [
+        "43c3e060f3ee255cc861422e"
+      ]
+    },
+    {
+      "_id": "f1442cc2ede60a70aa68f873",
+      "name": "Data structures",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266"
+      ],
+      "fields": [
+        "b55731f3f3b4f58c3bf8ce5a"
+      ]
+    },
+    {
+      "_id": "9caffc5434498e972b15911b",
+      "name": "Active Listening",
+      "sources": [
+        "d976662c1afc8b019b07e586"
+      ],
+      "fields": [
+        "e726389f37f6ad711ab1b25a"
+      ]
+    },
+    {
+      "_id": "6cef24e450c71a82fb6a5524",
+      "name": "Professional Content Writing",
+      "sources": [
+        "d976662c1afc8b019b07e586"
+      ],
+      "fields": [
+        "e726389f37f6ad711ab1b25a"
+      ]
+    },
+    {
+      "_id": "4901375131fe4ad90daa1032",
+      "name": "Electronics",
+      "sources": [
+        "e4df3c12e05379b5883687c4"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2"
+      ]
+    },
+    {
+      "_id": "3f3f3b1d981832ef80b59767",
+      "name": "Communication systems",
+      "sources": [
+        "e4df3c12e05379b5883687c4"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2"
+      ]
+    },
+    {
+      "_id": "ceeffab6f768732fb4dc6c00",
+      "name": "Embedded Systems",
+      "sources": [
+        "e4df3c12e05379b5883687c4",
+        "6f4ee3cf803d54f30c349e12",
+        "042246f5b3ffdfd17aa89dbf"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2",
+        "c2f2b13bd51019f342d313c1",
+        "434b27a43c27d8f9e04504d0"
+      ]
+    },
+    {
+      "_id": "67a127731421c4128746ff8b",
+      "name": "Sensors",
+      "sources": [
+        "e4df3c12e05379b5883687c4",
+        "a7a997874595331dad474886"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2",
+        "c2f2b13bd51019f342d313c1",
+        "434b27a43c27d8f9e04504d0"
+      ]
+    },
+    {
+      "_id": "a6fe53e9e5fe81f3f83e7ad6",
+      "name": "Automation",
+      "sources": [
+        "e4df3c12e05379b5883687c4",
+        "a7a997874595331dad474886"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2",
+        "c2f2b13bd51019f342d313c1",
+        "434b27a43c27d8f9e04504d0"
+      ]
+    },
+    {
+      "_id": "838933ca5dca2c9d5474c6b4",
+      "name": "HTML",
+      "sources": [
+        "995db2424e542b9e04dd4745",
+        "4b13c10bd1f22b130d8f68d1"
+      ],
+      "fields": [
+        "b8e242a60a745e6fa4dcaaae"
+      ]
+    },
+    {
+      "_id": "4ed6dbc37a3ec9fcf202877c",
+      "name": "Website auditing",
+      "sources": [
+        "ce32ab0b1b340b5771779b9b"
+      ],
+      "fields": [
+        "b8e242a60a745e6fa4dcaaae"
+      ]
+    },
+    {
+      "_id": "8f1f0a16c42ab5c0463580dd",
+      "name": "Web Development",
+      "sources": [
+        "ce32ab0b1b340b5771779b9b",
+        "995db2424e542b9e04dd4745",
+        "4b13c10bd1f22b130d8f68d1"
+      ],
+      "fields": [
+        "b8e242a60a745e6fa4dcaaae"
+      ]
+    },
+    {
+      "_id": "d4e628d17e38575bfc93b957",
+      "name": "IoT",
+      "sources": [
+        "6f4ee3cf803d54f30c349e12"
+      ],
+      "fields": [
+        "c2f2b13bd51019f342d313c1"
+      ]
+    },
+    {
+      "_id": "dc940ff21bbd6c7cefb067c1",
+      "name": "Device control",
+      "sources": [
+        "6f4ee3cf803d54f30c349e12"
+      ],
+      "fields": [
+        "c2f2b13bd51019f342d313c1"
+      ]
+    },
+    {
+      "_id": "67880832cb779bb65123fa05",
+      "name": "Quality Control",
+      "sources": [
+        "91858e648fc5aefabb4ee74f",
+        "6313295d708193157fea0591"
+      ],
+      "fields": [
+        "23b7303b0b77484754b3aa7d"
+      ]
+    },
+    {
+      "_id": "b04ce5a088bcc33f6d888eab",
+      "name": "Component testing",
+      "sources": [
+        "91858e648fc5aefabb4ee74f"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2",
+        "23b7303b0b77484754b3aa7d"
+      ]
+    },
+    {
+      "_id": "086def546ff2bbe550c25be7",
+      "name": "Quality documentation",
+      "sources": [
+        "91858e648fc5aefabb4ee74f"
+      ],
+      "fields": [
+        "23b7303b0b77484754b3aa7d"
+      ]
+    },
+    {
+      "_id": "0cbde2b0ae81135ad8a449f2",
+      "name": "Machine operation",
+      "sources": [
+        "6313295d708193157fea0591"
+      ],
+      "fields": [
+        "23b7303b0b77484754b3aa7d"
+      ]
+    },
+    {
+      "_id": "46074f2459061496094711db",
+      "name": "Production planning",
+      "sources": [
+        "6313295d708193157fea0591"
+      ],
+      "fields": [
+        "23b7303b0b77484754b3aa7d"
+      ]
+    },
+    {
+      "_id": "82bb19e479816223a5a3649c",
+      "name": "Electronics Manufacturing",
+      "sources": [
+        "5c823fe585682065b5043550",
+        "91858e648fc5aefabb4ee74f"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2",
+        "23b7303b0b77484754b3aa7d"
+      ]
+    },
+    {
+      "_id": "87816252f8e6616dfa634d5b",
+      "name": "Team coordination",
+      "sources": [
+        "5c823fe585682065b5043550"
+      ],
+      "fields": [
+        "87f23f3dd9a41a32e6837149"
+      ]
+    },
+    {
+      "_id": "f441f183250416732519eeec",
+      "name": "CSS",
+      "sources": [
+        "995db2424e542b9e04dd4745",
+        "4b13c10bd1f22b130d8f68d1"
+      ],
+      "fields": [
+        "b8e242a60a745e6fa4dcaaae"
+      ]
+    },
+    {
+      "_id": "022a54efbc6b5ce6194dc99f",
+      "name": "Java",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266",
+        "a748419609ab7ed6c1bd8032"
+      ],
+      "fields": [
+        "b55731f3f3b4f58c3bf8ce5a"
+      ]
+    },
+    {
+      "_id": "32c6b2d7bad25d0bc7979a6c",
+      "name": "Java OOPs",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266",
+        "a748419609ab7ed6c1bd8032"
+      ],
+      "fields": [
+        "b55731f3f3b4f58c3bf8ce5a"
+      ]
+    },
+    {
+      "_id": "1f33749842a278f5e1033ca7",
+      "name": "Self Learning",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266",
+        "a748419609ab7ed6c1bd8032"
+      ],
+      "fields": [
+        "7df0ed6ba03964f79364e8fe"
+      ]
+    },
+    {
+      "_id": "c3c3c80ccd517f82e24ec299",
+      "name": "Artificial Intelligence Foundations",
+      "sources": [
+        "a5839c84308c1464f7747883"
+      ],
+      "fields": [
+        "43c3e060f3ee255cc861422e"
+      ]
+    },
+    {
+      "_id": "91d61104b6495a00ace3da1b",
+      "name": "Robotics",
+      "sources": [
+        "042246f5b3ffdfd17aa89dbf",
+        "a5839c84308c1464f7747883",
+        "e4df3c12e05379b5883687c4"
+      ],
+      "fields": [
+        "434b27a43c27d8f9e04504d0"
+      ]
+    },
+    {
+      "_id": "7bc94c5e3b8d81e1f2d6493c",
+      "name": "C Programming",
+      "sources": [
+        "d462ec332dc9dfa10fb6c266",
+        "e4df3c12e05379b5883687c4",
+        "a748419609ab7ed6c1bd8032"
+      ],
+      "fields": [
+        "b55731f3f3b4f58c3bf8ce5a"
+      ]
+    },
+    {
+      "_id": "918260528f064c9b7ade2f95",
+      "name": "JavaScript",
+      "sources": [
+        "995db2424e542b9e04dd4745",
+        "4b13c10bd1f22b130d8f68d1"
+      ],
+      "fields": [
+        "b8e242a60a745e6fa4dcaaae",
+        "b55731f3f3b4f58c3bf8ce5a"
+      ]
+    },
+    {
+      "_id": "74ccbf3bdf2e4b44452b59ae",
+      "name": "Express.js",
+      "sources": [
+        "995db2424e542b9e04dd4745",
+        "4b13c10bd1f22b130d8f68d1"
+      ],
+      "fields": [
+        "b8e242a60a745e6fa4dcaaae"
+      ]
+    },
+    {
+      "_id": "e2a1112d6f6ac470997efa3a",
+      "name": "MongoDB",
+      "sources": [
+        "995db2424e542b9e04dd4745",
+        "4b13c10bd1f22b130d8f68d1"
+      ],
+      "fields": [
+        "b8e242a60a745e6fa4dcaaae"
+      ]
+    },
+    {
+      "_id": "4759ef963f99db2de767230c",
+      "name": "Node.js",
+      "sources": [
+        "995db2424e542b9e04dd4745",
+        "4b13c10bd1f22b130d8f68d1"
+      ],
+      "fields": [
+        "b8e242a60a745e6fa4dcaaae"
+      ]
+    },
+    {
+      "_id": "d3f928ed3321ea4a496ca6ab",
+      "name": "Handlebars.js",
+      "sources": [
+        "995db2424e542b9e04dd4745",
+        "4b13c10bd1f22b130d8f68d1"
+      ],
+      "fields": [
+        "b8e242a60a745e6fa4dcaaae"
+      ]
+    },
+    {
+      "_id": "fdbe057dbbece172316c12fc",
+      "name": "Front-End Development",
+      "sources": [
+        "995db2424e542b9e04dd4745",
+        "4b13c10bd1f22b130d8f68d1"
+      ],
+      "fields": [
+        "b8e242a60a745e6fa4dcaaae"
+      ]
+    },
+    {
+      "_id": "9a0adefea1c6e6cb1b85354a",
+      "name": "WordPress",
+      "sources": [],
+      "fields": [
+        "b8e242a60a745e6fa4dcaaae"
+      ]
+    },
+    {
+      "_id": "0ed1791061efd0840715d1c2",
+      "name": "Microcontrollers",
+      "sources": [
+        "5c823fe585682065b5043550",
+        "e4df3c12e05379b5883687c4",
+        "6f4ee3cf803d54f30c349e12",
+        "042246f5b3ffdfd17aa89dbf",
+        "a5839c84308c1464f7747883"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2",
+        "c2f2b13bd51019f342d313c1",
+        "434b27a43c27d8f9e04504d0"
+      ]
+    },
+    {
+      "_id": "81a2d4460569af82318ce4eb",
+      "name": "Leadership",
+      "sources": [
+        "5c823fe585682065b5043550",
+        "e4df3c12e05379b5883687c4",
+        "466975354e46a11c9c709505"
+      ],
+      "fields": [
+        "87f23f3dd9a41a32e6837149"
+      ]
+    },
+    {
+      "_id": "8f3534f9616bd0765f334f6a",
+      "name": "Overleaf LaTeX",
+      "sources": [
+        "e4df3c12e05379b5883687c4",
+        "8dd2ba4843a79169cd5e9fc3"
+      ],
+      "fields": [
+        "7df0ed6ba03964f79364e8fe"
+      ]
+    },
+    {
+      "_id": "97a1ec3d0e08e8ffb8ef220e",
+      "name": "Quality Assurance",
+      "sources": [
+        "91858e648fc5aefabb4ee74f"
+      ],
+      "fields": [
+        "23b7303b0b77484754b3aa7d"
+      ]
+    },
+    {
+      "_id": "edd65a53c84772e123d65a3c",
+      "name": "Home Automation",
+      "sources": [
+        "e4df3c12e05379b5883687c4",
+        "6f4ee3cf803d54f30c349e12"
+      ],
+      "fields": [
+        "c2f2b13bd51019f342d313c1"
+      ]
+    },
+    {
+      "_id": "6f0177fe1d4d7d29b0538d1e",
+      "name": "Production Control",
+      "sources": [
+        "6313295d708193157fea0591"
+      ],
+      "fields": [
+        "23b7303b0b77484754b3aa7d"
+      ]
+    },
+    {
+      "_id": "b007fc9a2cb84f1aca2db8f1",
+      "name": "Industrial Experience",
+      "sources": [
+        "91858e648fc5aefabb4ee74f",
+        "6313295d708193157fea0591"
+      ],
+      "fields": [
+        "23b7303b0b77484754b3aa7d"
+      ]
+    },
+    {
+      "_id": "74ce55e726b101dcf7f4ed93",
+      "name": "Embedded C",
+      "sources": [
+        "e4df3c12e05379b5883687c4",
+        "6f4ee3cf803d54f30c349e12"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2",
+        "c2f2b13bd51019f342d313c1",
+        "434b27a43c27d8f9e04504d0",
+        "b55731f3f3b4f58c3bf8ce5a"
+      ]
+    },
+    {
+      "_id": "a6151af13859def8dd07238f",
+      "name": "Embedded Software Programming",
+      "sources": [
+        "e4df3c12e05379b5883687c4"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2",
+        "c2f2b13bd51019f342d313c1",
+        "434b27a43c27d8f9e04504d0",
+        "b55731f3f3b4f58c3bf8ce5a"
+      ]
+    },
+    {
+      "_id": "0793f784c076909609c23bff",
+      "name": "MIT App Inventor",
+      "sources": [
+        "042246f5b3ffdfd17aa89dbf",
+        "e4df3c12e05379b5883687c4"
+      ],
+      "fields": [
+        "c2f2b13bd51019f342d313c1"
+      ]
+    },
+    {
+      "_id": "4225e414872c24398f17bd5d",
+      "name": "Analog Circuit Design",
+      "sources": [
+        "e4df3c12e05379b5883687c4"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2"
+      ]
+    },
+    {
+      "_id": "d9ee19e27b053c106a4e5d11",
+      "name": "Digital Circuit Design",
+      "sources": [
+        "e4df3c12e05379b5883687c4"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2"
+      ]
+    },
+    {
+      "_id": "26e101d53900e17033082b20",
+      "name": "Troubleshooting",
+      "sources": [
+        "042246f5b3ffdfd17aa89dbf",
+        "e4df3c12e05379b5883687c4"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2",
+        "23b7303b0b77484754b3aa7d"
+      ]
+    },
+    {
+      "_id": "5d95b2aef56c8b5602476027",
+      "name": "Telecommunications Engineering",
+      "sources": [
+        "e4df3c12e05379b5883687c4"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2"
+      ]
+    },
+    {
+      "_id": "fe50412dd5b8ac9b313583df",
+      "name": "Product Service",
+      "sources": [
+        "91858e648fc5aefabb4ee74f",
+        "5c823fe585682065b5043550"
+      ],
+      "fields": [
+        "23b7303b0b77484754b3aa7d"
+      ]
+    },
+    {
+      "_id": "8c2083323e126132243bf112",
+      "name": "Communication",
+      "sources": [
+        "e4df3c12e05379b5883687c4",
+        "d976662c1afc8b019b07e586"
+      ],
+      "fields": [
+        "e726389f37f6ad711ab1b25a"
+      ]
+    },
+    {
+      "_id": "9783c1326c86ab8c8ebcd4b3",
+      "name": "Project Management",
+      "sources": [
+        "995db2424e542b9e04dd4745",
+        "e4df3c12e05379b5883687c4",
+        "4b13c10bd1f22b130d8f68d1",
+        "6f4ee3cf803d54f30c349e12"
+      ],
+      "fields": [
+        "87f23f3dd9a41a32e6837149"
+      ]
+    },
+    {
+      "_id": "097b6b216b53c7876e135744",
+      "name": "Digital Electronics",
+      "sources": [
+        "e4df3c12e05379b5883687c4"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2"
+      ]
+    },
+    {
+      "_id": "d4106da950364d9b060d0fb8",
+      "name": "Circuit Design",
+      "sources": [
+        "5c823fe585682065b5043550",
+        "e4df3c12e05379b5883687c4",
+        "6f4ee3cf803d54f30c349e12"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2"
+      ]
+    },
+    {
+      "_id": "c107a578bcbc17d145325f26",
+      "name": "Electrical Design",
+      "sources": [
+        "91858e648fc5aefabb4ee74f",
+        "e4df3c12e05379b5883687c4"
+      ],
+      "fields": [
+        "d52dda93c532f7517660bae2"
+      ]
+    }
+  ],
+  "interests": [
+    "Building things",
+    "Leadership",
+    "Software development",
+    "Exploring unfamiliar words"
+  ],
+  "publications": [
+    {
+      "_id": "3627ea80208917375fa23a25",
+      "title": "Theory and Practical Guide for New Self-Learners",
+      "publishedAt": "2025-12-25",
+      "url": "https://foundation.coding.shidan.magmc.in/",
+      "topic": "Programming",
+      "art": "code",
+      "summary": "Start with loops, functions and pointers in C, then learn how to organize a program using classes and objects in Java"
+    },
+    {
+      "_id": "7509623a81d9a992f0d4088d",
+      "title": "AI & Machine Learning – Complete Self-Learning Syllabus",
+      "ongoing": true,
+      "url": "https://aiml.coding.shidan.magmc.in/",
+      "topic": "AI & ML",
+      "art": "network",
+      "summary": "Follow my study path from Python and data preparation to exploring patterns, training models and evaluating predictions"
+    }
+  ],
+  "community": [
+    {
+      "_id": "8b1597ba49059b82187b1ff8",
+      "name": "SIGNOS",
+      "role": "President",
+      "organization": "AKNSM Government Polytechnic College, Thirurangadi",
+      "startAt": "2023-06",
+      "endAt": "2024-06",
+      "summary": "I led the Electronics and Communication Engineering student association at AKNSM Government Polytechnic College, Thirurangadi",
+      "logo": "signos",
+      "description": "As president, I coordinated student initiatives to improve our department and learned how to take responsibility for the work we did together"
+    },
+    {
+      "_id": "8a037681883ccc391ed5535c",
+      "name": "National Cadet Corps",
+      "role": "A, B and C Certified Cadet",
+      "startAt": "2018-06",
+      "endAt": "2024-05",
+      "summary": "I earned all three NCC certificates through camps, leadership drills, field training and community service",
+      "logo": "ncc",
+      "description": "At training camps I helped coordinate teams and took part in firing practice. The NCC motto, “Unity and Discipline”, still shapes how I lead"
+    }
+  ],
+  "languages": [
+    {
+      "_id": "68d25cb582bc8c02b342e1f4",
+      "name": "Malayalam",
+      "level": "Native or bilingual proficiency"
+    },
+    {
+      "_id": "b21c44268b17a182802efcf3",
+      "name": "English",
+      "level": "Professional working proficiency",
+      "credential": "Duolingo score 105",
+      "date": "2026-09"
+    },
+    {
+      "_id": "c2c4b76c01e203e99e8b5e09",
+      "name": "Hindi",
+      "level": "Limited working proficiency"
+    },
+    {
+      "_id": "8dc73456d298307c282146b8",
+      "name": "Tamil",
+      "level": "Limited working proficiency"
+    }
+  ],
+  "certifications": [
+    {
+      "_id": "cbb2f0e60e994fe161abb287",
+      "name": "Build With AI Kochi",
+      "organization": "Hack2skill",
+      "type": "Participation",
+      "date": "2026-12",
+      "skills": [],
+      "images": []
+    },
+    {
+      "_id": "e9663e040daa975196a69f46",
+      "name": "Build with Codex",
+      "organization": "OpenAI × GeeksforGeeks",
+      "type": "Workshop completion",
+      "date": "2026-12",
+      "skills": [],
+      "images": []
+    },
+    {
+      "_id": "d879369c8783197194bf617e",
+      "name": "Duolingo English Test",
+      "organization": "Duolingo",
+      "type": "Score 105",
+      "date": "2026-09",
+      "skills": [],
+      "images": []
+    },
+    {
+      "_id": "d976662c1afc8b019b07e586",
+      "name": "EF SET English Certificate",
+      "organization": "EF Education First",
+      "type": "B2 Upper Intermediate",
+      "date": "2026-05",
+      "skills": [
+        "9caffc5434498e972b15911b",
+        "6cef24e450c71a82fb6a5524",
+        "8c2083323e126132243bf112"
+      ],
+      "images": []
+    },
+    {
+      "_id": "466975354e46a11c9c709505",
+      "name": "A, B and C Certificates",
+      "endAt": "2024-05",
+      "organization": "National Cadet Corps",
+      "type": "Cadet training",
+      "date": "2018-06",
+      "skills": [
+        "81a2d4460569af82318ce4eb"
+      ],
+      "images": []
+    },
+    {
+      "_id": "8dd2ba4843a79169cd5e9fc3",
+      "name": "LaTeX Training",
+      "organization": "ASAP Kerala",
+      "type": "Technical typesetting",
+      "skills": [
+        "8f3534f9616bd0765f334f6a"
+      ],
+      "images": []
+    }
+  ]
+}

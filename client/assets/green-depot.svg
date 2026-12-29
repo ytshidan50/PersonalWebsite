@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 110" fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <defs>
+  <linearGradient id="roof" x2="0" y2="1">
+   <stop stop-color="#588166"/><stop offset="1" stop-color="#214e3d"/>
+  </linearGradient>
+  <linearGradient id="front" x2="0" y2="1">
+   <stop stop-color="#21513c"/><stop offset=".28" stop-color="#538066"/><stop offset="1" stop-color="#325844"/>
+  </linearGradient>
+  <linearGradient id="glass" x2="0" y2="1">
+   <stop stop-color="#fff0ba"/><stop offset="1" stop-color="#de995f"/>
+  </linearGradient>
+  <pattern id="boards" width="20" height="7" patternUnits="userSpaceOnUse">
+   <path d="M0 .5H20" stroke="#142e26" stroke-opacity=".35"/><path d="M0 2H20" stroke="#d9dea0" stroke-opacity=".2"/>
+  </pattern>
+  <g id="window">
+   <path d="M0 2Q10-3 20 2V25H0Z" stroke="#193f31" stroke-width="3" fill="url(#glass)"/>
+   <path d="M10 0V24M0 11H20" stroke="#2c493a" stroke-width="2"/>
+   <path d="M-2 26H22" stroke="#ef9871" stroke-width="3"/>
+   <path d="M-1 24V1Q10-4 21 1V24" stroke="#d6c49d" stroke-width="2"/>
+  </g>
+ </defs>
+ <path d="M126 24V8H137V37" fill="#b85c47" stroke="#663c31" stroke-width="2"/>
+ <path d="M124 8H139" stroke="#e79066" stroke-width="5"/>
+ <path d="M24 40H140V103H24Z" fill="url(#front)"/>
+ <path d="M24 40H140V103H24Z" fill="url(#boards)"/>
+ <path d="M24 90H140V102H24Z" fill="#1e4335"/>
+ <path d="M11 47L34 19H129L153 47Z" fill="url(#roof)" stroke="#1c372b" stroke-width="2"/>
+ <path d="M17 41H147M23 34H141M29 27H135" stroke="#102e24" opacity=".5" stroke-width="2"/>
+ <path d="M33 19H129M17 39H147M23 32H141M29 25H135" stroke="#b4c995" opacity=".67"/>
+ <path d="M10 49H154M16 51V103M148 51V103M16 67L28 51M148 67L136 51" stroke="#183b2e" stroke-width="4"/>
+ <path d="M16 53V101M148 53V101" stroke="#9eac78" stroke-width="1.5"/>
+ <path d="M9 46H155" stroke="#d88060" stroke-width="3"/>
+ <use href="#window" x="30" y="60"/><use href="#window" x="114" y="60"/>
+ <path d="M55 102V35L82 12L109 35V102Z" fill="#729579" stroke="#203e32" stroke-width="3"/>
+ <path d="M55 102V35L82 12L109 35V102Z" fill="url(#boards)"/>
+ <path d="M48 37L82 7L116 37" stroke="#153f30" stroke-width="9"/>
+ <path d="M48 33L82 4L116 33" stroke="#e58a69" stroke-width="4"/>
+ <path d="M57 40V100M107 40V100" stroke="#ebd8ae" stroke-width="2"/>
+ <circle cx="82" cy="37" r="14" fill="#fff1c9" stroke="#1c4436" stroke-width="4"/>
+ <path d="M82 27V37L89 41" stroke="#16372c" stroke-width="2.6"/>
+ <path d="M68 103V71A14 14 0 0 1 96 71V103Z" fill="#133b2e" stroke="#e1cca3" stroke-width="3"/>
+ <path d="M82 58V103M69 70H95" stroke="#c5ab76" stroke-width="1.5"/>
+ <path d="M73 74H79V85H73ZM85 74H91V85H85Z" fill="url(#glass)"/>
+ <path d="M6 105H158" stroke="#705744" stroke-width="8"/><path d="M5 102H159" stroke="#d3b785" stroke-width="4"/>
+</svg>

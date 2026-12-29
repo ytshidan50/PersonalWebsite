@@ -1,0 +1,91 @@
+footer{display:block;width:min(82.8%,1196px);padding:0;margin:auto}
+.correspondence,.footnote{display:grid;grid-template-columns:1fr 1.12fr;gap:6%;align-items:center}
+.correspondence{padding:clamp(68px,11vh,140px) 0;scroll-margin-top:0}
+.invitation .section-title{max-width:9em;line-height:1.03;text-wrap:balance}
+.invitation .btn{padding:11px 22px;gap:10px;min-height:46px}
+.invitation svg{height:19px;width:19px}
+.composer{padding:clamp(19px,2.4vw,32px);border-radius:26px;--frost:24px;--tint:26%}
+.composer label{display:flex;align-items:center;gap:18px;color:var(--text);font-weight:600;font-size:.94rem;padding:0 0 16px;border-bottom:1px solid var(--border)}
+.composer label:focus-within{border-color:var(--accent)}
+.composer .body-field{padding-top:18px;flex-direction:column;align-items:stretch;gap:10px}
+.composer input,.composer textarea{appearance:none;min-width:0;color:var(--text);background:transparent;font:400 1rem/1.5 Arial,sans-serif;border:0;padding:3px 0;outline:none}
+.composer textarea{resize:vertical;min-height:82px;max-height:48vh;width:100%}
+.composer input{flex:1}
+.composer :is(input,textarea)::placeholder{color:color-mix(in srgb,var(--muted) 81%,transparent)}
+.compose-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px}
+.compose-actions .btn{min-height:43px;padding:9px 28px}
+.compose-actions button:disabled{opacity:.65;cursor:progress}
+.compose-status{font-size:.91rem;line-height:1.35;color:var(--accent)}
+.footnote{border-top:1px solid var(--border);padding:clamp(36px,5vw,60px) 0 18px;align-items:start}
+.signoff strong{color:#101110;font-size:clamp(32px,3.2vw,49px);line-height:1.06;letter-spacing:-.064em}
+[data-theme=dark] .signoff strong{color:#fff}
+.signoff span{display:block;font-size:.95rem;letter-spacing:.05em;font-weight:600;margin-top:10px}
+.signoff p{font-size:1.05rem;max-width:31ch;margin-top:20px;line-height:1.65;text-wrap:pretty}
+.footnote nav{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;align-items:start;font-size:1rem;font-weight:500}
+.route-column{display:grid;justify-items:start;gap:10px}
+.footnote a{color:var(--muted);line-height:1.38}
+.footnote a:is(:focus-visible,:hover){text-decoration:underline;text-underline-offset:4px;color:var(--accent)}
+.route-column h3{font-size:1.25rem;letter-spacing:-.035em;line-height:1.25;margin:0 0 5px}
+.route-column h3 a{color:var(--text)}
+body.landing>footer .route-column[data-page=landing],body.detail:not(.social-page,.works-page)>footer .route-column[data-page=portfolio],body.social-page>footer .route-column>a[href^="/socials"],
+.shutter[data-from=landing] .route-column[data-page=landing],.shutter[data-from=portfolio] .route-column[data-page=portfolio],.shutter[data-from=socials] .route-column>a[href^="/socials"]{display:none}
+body:is(.social-page,.works-page)>footer .footnote nav,.shutter:is([data-from=socials],[data-from=works]) .footnote nav{grid-template-columns:1fr 1.5fr}
+@media(max-width:910px){
+ footer{width:89%;padding-bottom:calc(var(--mini,82px) + env(safe-area-inset-bottom,0px))}.correspondence,.footnote{gap:4%;grid-template-columns:.85fr 1.15fr}
+ .invitation .btn{padding-inline:16px}.invitation .actions{gap:10px}
+}
+@media(max-width:760px){
+ .correspondence,.footnote{grid-template-columns:minmax(0,1fr);gap:36px}
+ .invitation .section-title{max-width:none;margin-bottom:22px}.footnote{padding-block:40px 20px}
+ .footnote nav{gap:18px;font-size:1rem}
+ body:is(.social-page,.works-page)>footer .footnote nav,.shutter:is([data-from=socials],[data-from=works]) .footnote nav{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);overflow-wrap:anywhere}
+ .signoff p{max-width:39ch}.composer label{gap:10px}
+}
+@media(max-width:395px){.invitation .btn{font-size:.85rem;padding:10px 14px}.composer label{flex-wrap:wrap}.composer input{flex-basis:100%}}
+
+/* A section can use a second column only when both lists will fit. */
+.footnote nav{container:foot-links / inline-size;align-self:center;align-items:start}
+.route-column{align-content:start;min-width:0}
+.route-column>a{max-width:100%}
+body.detail:not(.social-page,.works-page)>footer .route-column[data-page=landing],
+.shutter[data-from=portfolio] .route-column[data-page=landing]{justify-self:center}
+.footnote:not(:has(.route-column>a)){grid-template-columns:1fr;justify-items:center;text-align:center}
+.footnote:not(:has(.route-column>a)) nav{display:none}
+@media(min-width:761px){
+ .footnote{grid-template-columns:minmax(270px,.88fr) minmax(0,1.36fr);gap:5%;align-items:center}
+ body:is(.social-page,.works-page)>footer .footnote,.shutter:is([data-from=socials],[data-from=works]) .footnote{grid-template-columns:minmax(250px,.7fr) minmax(0,1.6fr);gap:4%}
+ body:is(.social-page,.works-page)>footer .footnote nav,.shutter:is([data-from=socials],[data-from=works]) .footnote nav{grid-template-columns:minmax(122px,.68fr) 2fr}
+}
+@container foot-links (min-width:490px){
+ .route-column:has(>a:nth-of-type(6)):only-child,
+ body.landing>footer .route-column[data-page=portfolio]:has(>a:nth-of-type(6)),
+ .shutter[data-from=landing] .route-column[data-page=portfolio]:has(>a:nth-of-type(6)){
+  display:block;column-count:2;column-gap:24px
+ }
+}
+@container foot-links (min-width:710px){
+ .route-column:has(>a:nth-of-type(6)){display:block;column-count:2;column-gap:22px}
+}
+.route-column h3{column-span:all}
+.route-column:has(>a:nth-of-type(6)){row-gap:0}
+.route-column:has(>a:nth-of-type(6))>a{display:block;break-inside:avoid;padding:5px 0}
+.route-column:has(>a:nth-of-type(6)) h3{margin-bottom:10px}
+/* On Portfolio only the Home column remains. Fit it alongside the
+   introduction as soon as those two blocks have enough space. */
+@media(min-width:510px) and (max-width:760px){
+ body.detail:not(.social-page,.works-page)>footer .footnote,.shutter[data-from=portfolio] .footnote{
+  grid-template-columns:minmax(0,1.6fr) minmax(8.25rem,1fr);
+  gap:5%;align-items:center;padding-block:32px 18px
+ }
+ .signoff p{margin-bottom:0}
+}
+@media(max-width:509px){
+ body.detail:not(.social-page,.works-page)>footer .footnote,.shutter[data-from=portfolio] .footnote{text-align:center;justify-items:center}
+ body.detail:not(.social-page,.works-page)>footer .footnote nav,.shutter[data-from=portfolio] .footnote nav{width:100%}
+ .route-column[data-page=landing]:only-child,body.detail:not(.social-page,.works-page)>footer .route-column[data-page=landing],.shutter[data-from=portfolio] .route-column[data-page=landing]{justify-items:center}
+}
+
+body.works-page>footer .route-column>a[href^="/works"],
+body:not(.landing)>footer [data-page=portfolio] a:is([href^="/works"],[href^="/socials"]),
+.shutter[data-from=works] .route-column>a[href^="/works"],
+.shutter:not([data-from=landing]) [data-page=portfolio] a:is([href^="/works"],[href^="/socials"]){display:none}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Shidan V — machine learning, electronics and automation portfolio.">
+<title>Shidan V | Portfolio</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('shidan-refined-lime-theme')==='dark'?'dark':'light'}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="assets/rest.webp">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+<header><nav id="links" class="glass" aria-label="Main navigation"><a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav><button class="switch" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme"><span class="switch-base" aria-hidden="true"></span><span class="switch-arm" aria-hidden="true"></span></button></header>
+<main class="shell">
+<section class="hero" id="home"><div class="hero-copy"><h1>SHIDAN <span class="accent">V</span></h1><p class="role">Machine Learning &nbsp; | &nbsp; Automation</p><div class="actions"><a class="btn primary glass" href="#contact">Get in touch</a></div></div><div id="portrait" class="glass">
+<div id="stage">
+<button id="avatar" type="button" aria-label="Offer a handshake"><img src="assets/rest.webp" alt="" width="768" height="768"></button>
+<div id="speech" class="bubble" role="status" hidden></div>
+<button type="button" id="tour" class="bubble" aria-controls="links" hidden>Click me for a walkthrough</button>
+<button id="palm" type="button" aria-label="Shake hands. Hold and drag up or down, or press Enter." hidden></button>
+</div></div></section>
+<section id="about" data-mood="Nod" class="content"><h2 class="section-title">About</h2><p class="intro">I'm Shidan V, an Electronics and Communication Engineering diploma holder transitioning into machine learning engineering. My experience in electronics manufacturing, production and quality engineering shapes how I approach practical technical problems</p><p class="intro">I'm developing skills in Python, data analysis and machine learning, with a particular interest in intelligent systems, IoT and automation</p></section>
+<section id="skills" data-mood="Think" class="content"><h2 class="section-title">Skills</h2><div class="cards"><article class="tile glass"><h3>Machine learning</h3><p>Regression, classification, model evaluation and exploratory data analysis</p></article><article class="tile glass"><h3>Python &amp; data</h3><p>Python, NumPy, Pandas, Matplotlib, scikit-learn and Django</p></article><article class="tile glass"><h3>Electronics &amp; automation</h3><p>Embedded systems, IoT, electronics manufacturing and quality control</p></article></div></section>
+<section id="projects" data-mood="Celebrate" class="content"><h2 class="section-title">Projects</h2><div class="cards"><article class="tile glass"><div class="tile-label">AUTOMATION</div><h3>Borewell Automation</h3><p>An electronics automation project focused on borewell operation</p></article><article class="tile glass"><div class="tile-label">IoT</div><h3>Advanced Home Automation</h3><p>A project exploring connected control for home systems</p></article><article class="tile glass"><div class="tile-label">MACHINE LEARNING</div><h3>Bike Rental Prediction</h3><p>Regression experiments using weather variables to estimate rental demand</p></article></div><div class="actions contact-actions"><a class="btn secondary glass" href="https://github.com/ytshidan50" target="_blank" rel="noopener">View GitHub</a></div></section>
+<section id="contact" data-mood="Listen" class="content"><h2 class="section-title">Get in touch</h2><p class="intro">Connect with me to discuss machine learning, electronics, automation or potential collaborations</p><div class="actions contact-actions"><a class="btn primary" href="https://shidan.magmc.in/" target="_blank" rel="noopener">Personal website</a><a class="btn secondary glass" href="https://github.com/ytshidan50" target="_blank" rel="noopener">GitHub</a></div></section>
+<footer>© Shidan V</footer>
+</main>
+<canvas id="fx" aria-hidden="true" hidden></canvas>
+<script type="module" src="site.js"></script>
+</body></html>

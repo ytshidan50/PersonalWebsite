@@ -1,0 +1,32 @@
+/* Speech sits in its own plane above the portrait or the walking character. */
+.bubble{
+ --foam:color-mix(in srgb,var(--bg) 36%,transparent);
+ --bubble-shadow:inset 0 1px 1px var(--rim),inset 0 -2px 3px color-mix(in srgb,var(--border) 41%,transparent),0 7px 18px -5px var(--shadow);
+ position:absolute;z-index:2;bottom:calc(100% + 15px);width:max-content;max-width:min(96%,330px);
+ color:var(--text);font-size:14px;font-weight:600;line-height:1.42;text-align:center;
+ border-radius:48px 42px 46px 38px / 39px 44px 43px 45px;padding:13px 22px;
+ transform-origin:50% 108%;animation:speak .34s cubic-bezier(.25,.75,.33,1.25)
+}
+.bubble,.bubble:before,.bubble:after{
+ border:1px solid var(--border);background:var(--foam);box-shadow:var(--bubble-shadow);
+ -webkit-backdrop-filter:blur(18px) saturate(1.22);backdrop-filter:blur(18px) saturate(1.22)
+}
+.bubble:before,.bubble:after{content:"";position:absolute;pointer-events:none;border-radius:50%;width:12px;height:12px;left:calc(50% - 19px);top:calc(100% + 3px)}
+.bubble:after{left:calc(50% - 5px);top:calc(100% + 18px);width:7px;height:7px}
+#tour{left:calc(50% - 11px);bottom:calc(100% + 28px);max-width:min(198px,66vw);padding:13px 20px;pointer-events:auto;font-size:13.5px;transform-origin:9% 132%;text-wrap:balance}
+#tour:before{left:19px;top:calc(100% + 4px)}
+#tour:after{left:8px;top:calc(100% + 20px)}
+#tour:hover{--foam:color-mix(in srgb,var(--bg) 52%,transparent)}
+@keyframes speak{from{opacity:0;scale:.82}to{opacity:1;scale:1}}
+@media(max-width:740px){
+ #speech,.speech-reserve{font-size:13px;bottom:calc(100% + 10px);padding:9px 15px;line-height:1.31}
+ .hero{row-gap:clamp(74px,10svh,90px)}
+}
+@media(max-height:550px) and (min-width:741px){#speech,.speech-reserve{bottom:calc(100% + 10px);padding:8px 16px;font-size:12px}}
+
+/* Keep the short prompt in the left gutter beside the last mobile folder. */
+@media(max-width:740px){
+ .detail #tour{left:0;bottom:calc(100% + 22px);padding:10px 12px;font-size:12.5px}
+ .detail #tour:before{left:22px}
+ .detail #tour:after{left:31px}
+}

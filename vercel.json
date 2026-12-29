@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build && npm test",
+  "outputDirectory": "dist/client",
+  "trailingSlash": false,
+  "redirects": [
+    {"source":"/about.html","destination":"/#about","permanent":false},
+    {"source":"/portfolio/education/ef-set-english","destination":"/portfolio#certifications","permanent":false}
+  ],
+  "rewrites": [
+    {"source":"/cv/download","destination":"/ShidanCV.pdf"}
+  ],
+  "headers": [
+    {"source":"/cv/download","headers":[
+      {"key":"Content-Disposition","value":"attachment; filename=\"ShidanCV.pdf\""},
+      {"key":"Content-Type","value":"application/pdf"},
+      {"key":"Cache-Control","value":"no-cache"}
+    ]},
+    {"source":"/ShidanCV.pdf","headers":[
+      {"key":"Cache-Control","value":"no-cache"},
+      {"key":"X-Content-Type-Options","value":"nosniff"}
+    ]}
+  ]
+}

@@ -1,0 +1,251 @@
+/* Section focus after routing must not frame the page. Interactive controls retain their focus rings. */
+main:focus,section[tabindex="-1"]:focus,#socials:focus{outline:none}
+/* Only the docked guide presents the search button. */
+#find-toggle{display:none}
+.away #links #find-toggle{display:flex;align-items:center;flex:none;min-height:40px;padding:0 15px;border-radius:24px;font-size:.91rem;font-weight:600;text-align:left;color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent);outline-offset:-3px}
+.away #links #find-toggle:is(:hover,:focus-visible){background:color-mix(in srgb,var(--accent) 18%,transparent)}
+html:has(#finder[open]){overflow:hidden}
+#finder{color:var(--text);padding:0;margin:clamp(16px,14vh,150px) auto auto;background:color-mix(in srgb,var(--bg) 90%,transparent);width:min(620px,92vw);max-height:80dvh;border-radius:25px;border:1px solid var(--border);box-shadow:0 34px 120px #061d1445;overflow:hidden}
+#finder::backdrop{backdrop-filter:blur(14px);background:#07190f48}
+.finder-bar{display:flex;align-items:center;gap:16px;border-bottom:1px solid var(--border);padding:16px 20px}
+.finder-bar input{background:none;color:var(--text);font:inherit;font-size:1.15rem;outline:none;border:none;flex:1;min-width:0}
+.finder-bar input::placeholder{color:var(--muted)}
+.finder-bar button{height:35px;width:35px;border-radius:50%;font-size:22px;background:color-mix(in srgb,var(--accent) 10%,transparent)}
+#matches{overflow:auto;overscroll-behavior:contain;max-height:min(57dvh,510px);padding:8px;scrollbar-width:thin}
+#matches:empty,#finder-status:empty{display:none}
+#finder-status{padding:26px}
+#matches a{display:flex;justify-content:space-between;align-items:center;gap:13px;line-height:1.35;font-size:1rem;padding:15px;border-radius:16px;font-weight:600}
+#matches a[aria-selected=true]{background:var(--accent);color:var(--on-accent)}
+#matches a:not([aria-selected=true]):hover{background:color-mix(in srgb,var(--accent) 11%,transparent)}
+#matches a span{font-size:.875rem;font-weight:400}
+@media(max-width:1020px){#theme-toggle{right:2%}}
+@media(max-width:740px){
+ #hero-nav a{padding-inline:4px;font-size:clamp(.79rem,2.5vw,.875rem)}
+}
+@media(max-width:460px){
+ #hero-nav a[href*="#hobbies"]{display:none}
+ #hero-nav a{padding-inline:3px;font-size:clamp(.75rem,3.2vw,.87rem)}
+}
+/* Rotate both sides on a single clock, including when a flip reverses early. */
+@property --portrait-progress{syntax:"<number>";inherits:true;initial-value:0}
+#portrait{perspective:1050px;--portrait-progress:0;transition:--portrait-progress .62s cubic-bezier(.43,0,.57,1)}
+#portrait.flipped{--portrait-progress:1}
+#portrait .real-me,#portrait #avatar{backface-visibility:hidden;transform-origin:50% 50%}
+#portrait #avatar{transform:rotateY(calc(180deg * var(--portrait-progress)));opacity:clamp(0,1 - var(--portrait-progress) * 2.12,1)}
+#portrait .real-me{position:absolute;inset:auto 0 0;pointer-events:none;object-fit:contain;object-position:center bottom;width:100%;height:84%;border-radius:inherit;transform:rotateY(calc((var(--portrait-progress) - 1) * 180deg));opacity:clamp(0,var(--portrait-progress) * 2.12 - 1.12,1)}
+#portrait.flipped #stage{cursor:pointer}
+#portrait .speech-reserve{left:50%;transform:translateX(-50%);visibility:hidden;pointer-events:none;animation:none;backdrop-filter:none;box-shadow:none}
+@media(min-width:741px){.hero{padding-top:max(116px,calc(var(--bar-end,85px) + var(--speech-h,69px) + 36px))}}
+@media(max-width:740px){.hero{padding-top:max(94px,calc(var(--bar-end,61px) + 22px));row-gap:max(84px,calc(var(--speech-h,72px) + 26px))}}
+@media(prefers-reduced-motion:reduce){#portrait,#hero-nav,#hero-nav[inert]{transition:none}}
+/* Fade the photograph as one layer so the live theme shows through every edge. */
+#about{position:relative;isolation:isolate;container-type:inline-size}
+#about .intro{max-width:75%;text-wrap:pretty;color:var(--text)}
+.about-scene{
+ position:absolute;z-index:-1;pointer-events:none;inset:0;max-height:150cqi;margin-block:auto;
+ mask-image:linear-gradient(to right,transparent,#0009 16%,#000c 46%,#000 78%,transparent),
+            linear-gradient(to bottom,transparent,#000 24%,#000 72%,transparent);
+ mask-composite:intersect
+}
+.about-scene img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 55%;opacity:.35}
+[data-theme=dark] .about-scene img{opacity:.24}
+@media(max-width:1024px){
+ .about-scene img{opacity:.25}
+ [data-theme=dark] .about-scene img{opacity:.19}
+}
+@media(max-width:740px){
+ #about .intro{max-width:none}
+ .about-scene{mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent),linear-gradient(transparent,#000 25%,#000 75%,transparent)}
+ .about-scene img{opacity:.21}
+ [data-theme=dark] .about-scene img{opacity:.17}
+}
+
+/* A tab keeps its own panel when moved between skill windows. */
+#skill-index,.skill-split{display:flex;align-items:stretch;flex-direction:column;gap:16px;min-width:0;padding:0}
+.skill-split.across{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,302px),1fr));align-items:start}
+.skill-split>.skill-split{min-width:0}
+.skill-preview{left:0;top:0;contain:strict;pointer-events:none;position:fixed;z-index:498;border-radius:18px;background:color-mix(in srgb,var(--accent) 19%,transparent);box-shadow:inset 0 0 0 2px var(--accent)}
+.skill-window{--frost:22px;border-radius:22px;min-width:0;container-type:inline-size}
+.skill-window.maximized .skill-line{min-height:clamp(380px,58dvh,660px)}
+.skill-window.maximized .skill-line .skill-chips>*:nth-child(n+9){display:revert}
+.skill-window.maximized .more-skills{display:none}
+.skill-window:has(.tab-menu){z-index:6}
+.tab-strip{display:flex;align-items:center;gap:13px;padding:7px 12px 0 16px;background:color-mix(in srgb,var(--accent) 8%,transparent);border-bottom:1px solid var(--border);border-radius:22px 22px 0 0}
+.skill-window:has(.skill-rows[hidden]) .tab-strip{border-radius:inherit;border:0}
+.window-dots{display:flex;align-items:center;margin:0 0 7px -3px;flex:none}
+.window-dots button{width:20px;height:30px;position:relative;padding:0;display:grid;place-content:center;border-radius:8px}
+.window-dots button:before{content:"";display:block;width:12px;height:12px;background:var(--dot);border-radius:50%;box-shadow:inset 0 0 0 .65px #0002,inset 0 1px 1px #ffffff25}
+.window-dots button:after{content:"";position:absolute;top:50%;left:50%;width:7px;height:7px;transform:translate(-50%,-50%);opacity:0}
+.window-dots:hover button:after,.window-dots button:focus-visible:after{opacity:.67}
+[data-win=close]{--dot:#ff5f57}
+[data-win=min]{--dot:#febc2e}
+[data-win=zoom]{--dot:#28c840}
+[data-win=close]:after{background:linear-gradient(45deg,transparent 41%,#461515 42% 58%,transparent 59%),linear-gradient(-45deg,transparent 41%,#461515 42% 58%,transparent 59%)}
+[data-win=min]:after{background:linear-gradient(transparent 40%,#4d3400 41% 59%,transparent 60%)}
+[data-win=zoom]:after{background:linear-gradient(45deg,#05310e 41%,transparent 42% 58%,#05310e 59%)}
+.tab-scroll{position:relative;touch-action:none;display:flex;flex:1;min-width:0;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:none;align-items:end;gap:3px}
+.tab-scroll::-webkit-scrollbar{display:none}
+.tab-scroll button{position:relative;flex:none;white-space:nowrap;padding:14px 16px;border-radius:13px 13px 0 0;font-size:.93rem;color:var(--muted);font-weight:600;outline-offset:-4px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.tab-scroll button:hover,.tab-options:hover,.tab-menu button:hover{background:var(--border)}
+.tab-scroll button[aria-selected=true]{color:var(--accent);background:color-mix(in srgb,var(--bg) 77%,transparent);box-shadow:inset 0 -2px 0 var(--accent)}
+.tab-scroll .moving{opacity:.35;cursor:grabbing}
+.tab-scroll .insert-at:before,.tab-scroll .insert-end:after{content:"";position:absolute;inset:5px auto 5px 0;width:3px;background:var(--accent);border-radius:4px}
+.tab-scroll .insert-end:after{left:auto;right:0}
+.tab-options{height:33px;width:33px;display:grid;place-content:center;margin-bottom:6px;border-radius:50%;flex:none}
+.tab-options:before{content:"";width:7px;height:7px;border-right:1.7px solid currentColor;border-bottom:1.7px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+.tab-menu.glass{scrollbar-width:thin;scrollbar-color:var(--border) transparent;display:grid;position:absolute;z-index:5;top:49px;right:9px;width:min(260px,94%);max-height:min(315px,52dvh);overflow:auto;border-radius:16px;--tint:96%;padding:7px}
+.tab-menu button{padding:9px 12px;text-align:left;border-radius:9px;font-size:.91rem}
+.tab-menu button[aria-current]{background:var(--accent);color:var(--on-accent)}
+.tab-menu hr{width:100%;height:1px;background:var(--border);border:0;margin:5px 0}
+.skill-ghost{max-width:min(280px,94vw);text-align:center;text-wrap:balance;position:fixed;top:0;left:0;z-index:500;pointer-events:none;user-select:none;padding:11px 18px;border-radius:14px;background:var(--accent);color:var(--on-accent);box-shadow:0 8px 32px var(--shadow);font-weight:600;font-size:.92rem}
+@container(max-width:520px){
+ .tab-strip{gap:6px;padding-inline:12px 5px}
+ .tab-scroll button{font-size:.86rem;padding:14px 11px}
+ .skill-window .skill-line{padding:20px;min-height:295px}
+ .skill-window .topic-head{gap:8px}
+ .skill-window .topic-head h3{font-size:1.16rem;overflow-wrap:anywhere}
+ .skill-window .topic-head svg{width:20px;flex:none}
+ .skill-window .topic-head span{font-size:.83rem}
+ .skill-window .skill-chips summary,.skill-window .skill-chips>span{padding:7px 10px;font-size:.9rem}
+}
+@container(max-width:360px){.skill-window .skill-line{min-height:345px}.skill-window .topic-head svg{display:none}}
+
+.skill-line{display:block;border:0;padding:clamp(23px,3vw,38px);min-height:285px}
+.topic-head{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.topic-head svg{color:var(--accent);width:28px;height:28px}
+.topic-head h3{padding:0;font-size:clamp(21px,2.1vw,32px);letter-spacing:-.042em}
+.topic-head span{margin-left:auto;white-space:nowrap;color:var(--muted);font-size:.94rem}
+.skill-chips{gap:10px 9px}
+.skill-chips>span,.skill-chips summary{padding:8px 15px;font-size:1rem;border-radius:13px}
+.skill-line:not(.expanded) .skill-chips>*:nth-child(n+9){display:none}
+.skill-chips .found{outline:2px solid var(--accent);outline-offset:4px;border-radius:12px}
+.skill-line .more-skills{margin:12px 0 0}
+@media(max-width:600px){.skill-line{padding:21px;min-height:354px}.skill-chips>span,.skill-chips summary{font-size:.9rem;padding:7px 10px}.topic-head{gap:9px}.topic-head svg{width:22px}.topic-head span{font-size:.84rem}}
+.story:target h3,.guide:target h3{text-decoration:underline;text-underline-offset:5px}
+/* Business cards */
+#socials{min-height:80svh;padding-bottom:clamp(48px,8svh,92px)}
+.social-table{padding:3% 1.8%;gap:clamp(27px,3vw,52px) 2.45%;grid-template-columns:repeat(3,minmax(0,1fr))}
+.social-piece{--brand:#2264bd;--shade:var(--brand);--brand-light:#81b9ff;--end:var(--brand);scroll-margin-top:90px;container-type:inline-size}
+[data-brand=linkedin]{--brand:#0a66c2;--brand-light:#70baff}
+[data-brand=facebook]{--brand:#1664df;--brand-light:#82b9ff}
+[data-brand=instagram]{--brand:#c01970;--brand-light:#ff86bc;--end:#ff922f}
+[data-brand=reddit]{--brand:#c63800;--brand-light:#ff8959}
+[data-brand=steam]{--brand:#184d78;--end:#00adee;--brand-light:#80d3ff}
+[data-brand=github]{--brand:#24292f;--brand-light:#fafbfc}
+[data-brand=x]{--brand:#121212;--brand-light:#f5f5f5}
+[data-theme=dark] .social-piece{--shade:var(--brand-light)}
+.social-face{flex-direction:row;align-items:center;justify-content:start;gap:0;aspect-ratio:1.8;min-height:unset;width:100%;border-radius:5cqw;display:grid;grid-template-columns:24% 1fr;grid-template-rows:1fr 1fr;padding:10%;column-gap:9%;color:var(--text);}
+.social-mark{grid-row:1/-1;width:100%;margin:0;align-self:center;color:var(--shade)}
+.social-face strong{font-size:6.3cqw;line-height:1.28;align-self:end}
+.social-face>span:last-child{font-size:5cqw;color:var(--muted);align-self:start;margin-top:1.2cqw}
+.social-piece:target,.social-piece:is(:hover,:focus-visible){z-index:3}
+.social-piece:focus{outline:none}
+.social-piece:focus-visible .social-face{outline:2px solid var(--shade);outline-offset:3px}
+@media(min-width:961px){.social-piece:nth-last-child(2):nth-child(3n+1),.social-piece:last-child:nth-child(3n+2){left:53.8%}}
+.social-piece:is(:hover,:focus-visible) .social-face{transform:translate(var(--shift),-5%) scale(1.055)}
+@media(max-width:960px){.social-table{grid-template-columns:repeat(2,minmax(0,1fr));gap:6vw 4%}}
+@media(max-width:590px){.social-table{grid-template-columns:1fr;padding:24px 5%;gap:24px}.social-piece{max-width:350px;width:100%;justify-self:center}}
+@media(prefers-reduced-motion:reduce){
+ #portrait #avatar,#portrait .real-me{transition:none}.social-piece{animation:none}.social-face,.social-piece:hover .social-face{transition:none;transform:none}
+}
+/* A shared profile URL must land on its final card position even during the deal. */
+.social-piece:target{animation:none}
+
+/* Optical displacement affects only the backdrop. The thin, uniform
+   material and soft contact shadow keep the controls legible at rest. */
+.glass,.reader,.cert-focus,.cert-surface,#finder,.flap,.btn.primary{
+ --wash:none;
+ --film:color-mix(in srgb,var(--accent) 5%,transparent);
+ --pane-shadow:0 10px 26px -10px var(--shadow),0 3px 8px -4px var(--shadow)
+}
+.glass:not(.primary),.cert-surface,.reader,.cert-focus,#finder,.btn.primary,.case .flap{
+ border:none;
+ background:var(--wash),var(--film);
+ box-shadow:var(--pane-shadow);
+ -webkit-backdrop-filter:blur(var(--softness,3px)) saturate(1.18);backdrop-filter:blur(var(--softness,3px)) saturate(1.18)
+}
+@supports (backdrop-filter:url("#refraction")){
+ .glass:not(.primary),.cert-surface,.reader,.cert-focus,#finder,.btn.primary,.case .flap{
+   backdrop-filter:var(--bend,) blur(var(--softness,.65px)) saturate(1.18)
+ }
+}
+#links,.tab-menu.glass,.reader,.cert-focus,#finder{
+ --film:color-mix(in srgb,var(--bg) 80%,transparent);--softness:14px
+}
+.reader,.cert-focus,#finder{--pane-shadow:0 28px 80px #061d1445}
+.reader .post-head{margin:2px 2px 0;border-radius:23px 23px 0 0;background:color-mix(in srgb,var(--bg) 66%,transparent)}
+.btn.primary{
+ --film:color-mix(in srgb,var(--button) 84%,transparent);
+ --pane-shadow:0 9px 20px -9px var(--shadow);--softness:1px
+}
+.social-face.glass{
+ --film:color-mix(in srgb,var(--bg) 5%,transparent);--softness:.65px;
+ --wash:linear-gradient(115deg,color-mix(in srgb,var(--shade) 21%,transparent),color-mix(in srgb,var(--shade) 4%,transparent) 58%,color-mix(in srgb,var(--end) 14%,transparent))
+}
+.social-piece:is(:hover,:focus-visible,:target) .social-face.glass{box-shadow:0 19px 38px -14px var(--shadow)}
+.case .flap{
+ --film:color-mix(in srgb,var(--lid) 57%,transparent);
+ --wash:linear-gradient(165deg,transparent,color-mix(in srgb,var(--lid) 78%,transparent) 64%,color-mix(in srgb,var(--base) 60%,transparent));
+ --softness:2px;--pane-shadow:0 -2px 5px #132b2124,0 20px 28px -15px #14291d48
+}
+.folder.open .flap{--softness:1.2px}
+@media(min-width:961px){.social-piece:last-child:nth-child(3n+1){grid-column:2}}
+@media(min-width:591px) and (max-width:960px){.social-piece:last-child:nth-child(odd){left:54%}}
+
+/* Put the lower optical edge in front of the character and the photograph.
+   The soft crop only applies while the character is inside the frame. */
+#portrait #avatar,#portrait .real-me{
+ -webkit-mask-image:linear-gradient(to top,transparent 1px,#000 11px);
+ mask-image:linear-gradient(to top,transparent 1px,#000 11px)
+}
+#portrait::after{
+ content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:inherit;
+ -webkit-mask-image:linear-gradient(to top,#000 0,transparent 19px);
+ mask-image:linear-gradient(to top,#000 0,transparent 19px);
+
+ -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)
+}
+@supports (backdrop-filter:url("#refraction")){
+ #portrait::after{backdrop-filter:blur(1.2px) var(--front-bend,blur(0))}
+}
+
+/* Overlay follows the real outline in local coordinates. It multiplies
+   the underlying RGB, keeping each reflection in its own hue. */
+.glass:not(.bubble,#skill-index *)::before,.case .flap::before,.cert-surface::before,.reader::before,.cert-focus::before,#finder::before,.btn.primary::before{
+ content:"";pointer-events:none;position:absolute;inset:0;border-radius:inherit;
+ mix-blend-mode:overlay;
+ box-shadow:inset 1px 1.5px 2px rgb(255 255 255 / .77),inset -1px -1px 2px rgb(255 255 255 / .51),inset 0 0 10px 1px rgb(255 255 255 / .36);
+ mask-image:linear-gradient(124deg,#000 1%,#0007 31%,#0005 59%,#000e 94%)
+}
+.station .sign.glass{backdrop-filter:none;-webkit-backdrop-filter:none;--wash:linear-gradient(150deg,color-mix(in srgb,var(--accent) 9%,transparent),transparent 70%)}
+.station:is(:hover,:focus-visible) .sign.glass{--film:color-mix(in srgb,var(--accent) 11%,transparent)}
+/* Let the pane sample the scene once. Everything inside is painted in
+   the same layer, so both the tint and the curved edge move with the text. */
+#skill-index .skill-window{
+ --film:color-mix(in srgb,var(--bg) 16%,transparent);
+ --wash:linear-gradient(124deg,color-mix(in srgb,var(--accent) 12%,transparent),transparent 54%,color-mix(in srgb,var(--accent) 6%,transparent));
+ --pane-shadow:inset 1px 1px 2px color-mix(in srgb,var(--accent) 34%,transparent),inset -1px -1px 2px color-mix(in srgb,var(--accent) 23%,transparent),inset 0 0 9px color-mix(in srgb,var(--accent) 11%,transparent),0 9px 21px -10px var(--shadow);
+ -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)
+}
+#skill-index :is(.skill-split .skill-window,.skill-window:has(.skill-rows[hidden])),
+#skill-index.docking .skill-window,#skill-index .skill-chips .glass{
+ -webkit-backdrop-filter:none;backdrop-filter:none
+}
+#skill-index .skill-split .skill-window{
+ --film:color-mix(in srgb,var(--bg) 32%,transparent)
+}
+.skill-chips :is(summary,span).glass{
+ --film:color-mix(in srgb,var(--accent) 8%,transparent);
+ --wash:linear-gradient(135deg,color-mix(in srgb,var(--accent) 15%,transparent),transparent 55%,color-mix(in srgb,var(--accent) 8%,transparent));
+ --pane-shadow:inset .8px 1px 1.5px color-mix(in srgb,var(--accent) 40%,transparent),
+ inset -.8px -1px 1.5px color-mix(in srgb,var(--accent) 23%,transparent),
+ inset 0 0 6px color-mix(in srgb,var(--accent) 14%,transparent),0 3px 6px -3px var(--shadow);
+ position:relative
+}
+.skill-chips details summary.glass:hover{--film:color-mix(in srgb,var(--accent) 19%,transparent)}
+.skill-chips details[open] summary.glass{--film:color-mix(in srgb,var(--button) 86%,transparent);color:var(--on-accent)}
+.sign.glass,.interests li.glass{box-shadow:0 9px 21px -10px var(--shadow),0 2px 5px -3px var(--shadow)}
+.bubble,.bubble::before,.bubble::after{border:0;--bubble-shadow:0 6px 18px -6px var(--shadow)}
+@supports (backdrop-filter:url("#refraction")){
+ #speech,#tour{backdrop-filter:var(--bend,blur(0)) blur(5px)}
+}

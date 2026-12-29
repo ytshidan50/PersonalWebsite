@@ -1,0 +1,15 @@
+/dist/
+.env*
+!.env.example
+.dev.vars*
+.sites-runtime/
+.wrangler/
+node_modules/
+/.vercel/
+/client/**/index.html
+/client/style.css
+/client/site.js
+/client/model.js
+/client/fallback.js
+/client/assets/arched-tunnel.svg
+/client/assets/site-search.json
